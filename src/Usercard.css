@@ -1,0 +1,15 @@
+.card{
+    background: white;
+    text-align: center;
+}
+
+.delete-button{
+    background: white;
+    cursor : pointer;
+    margin-top: 10px;
+    padding: 7px 10px;
+}
+
+.delete-button :hover {
+    background-color: black;
+}
